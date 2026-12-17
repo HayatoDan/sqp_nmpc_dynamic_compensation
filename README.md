@@ -90,7 +90,8 @@ and eight manuscript figure PDFs are under
 [CC BY 4.0](reference/TERMS.md).
 
 To cite the software, use Hayato Dan, *SQP NMPC Dynamic Compensation*, version 1.0.0.
-See [CITATION.cff](CITATION.cff) for machine-readable citation metadata.
+Use the [version 1.0.0 DOI](https://doi.org/10.5281/zenodo.25315798) for reproducible citations. See
+[CITATION.cff](CITATION.cff) and the [IEEE BibTeX entry](docs/submission/software.bib).
 
 The scripts reproduce the numerical data and plots presented in the paper.
 The generated figures may look slightly different because the authors manually

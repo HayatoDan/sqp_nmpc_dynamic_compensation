@@ -10,3 +10,4 @@ repository-code: "https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation"
 license: MIT
 abstract: "MATLAB reproduction package for Dynamic Compensation of SQP for Nonlinear MPC With a Finite-Iteration QP Solver."
 date-released: 2026-12-17
+doi: "10.5281/zenodo.25315798"

@@ -1,0 +1,11 @@
+SQP NMPC Dynamic Compensation
+Software author: Hayato Dan
+Version: 1.0.0
+Release date: 2026-12-17
+GitHub repository: https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation
+GitHub release: https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation/releases/tag/v1.0.0
+Zenodo archive: https://zenodo.org/records/25315798
+DOI for citation (v1.0.0): https://doi.org/10.5281/zenodo.25315798
+Concept DOI (all versions): https://doi.org/10.5281/zenodo.25315797
+Software license: MIT
+Reference data and figure PDFs: CC BY 4.0

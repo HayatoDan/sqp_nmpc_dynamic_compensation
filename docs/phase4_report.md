@@ -1,13 +1,13 @@
 # Phase 4 publication record
 
-The package is prepared for the first release of **SQP NMPC Dynamic Compensation** by Hayato Dan.
-Version 1.0.0 is intended for the public repository below. The manuscript remains
-unpublished and its files are outside the scope of this release.
+**SQP NMPC Dynamic Compensation** by Hayato Dan was released as version 1.0.0 on 17 December 2026.
+The manuscript remains unpublished.
 
-- Public repository: https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation
-- GitHub Release, Zenodo record, version DOI and concept DOI: awaiting publication.
-- Release date in CITATION.cff: to be added on the actual release date.
-- PaperPlaza file and IEEE BibTeX: to be finalized from the verified version DOI.
+- [Public repository](https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation)
+- [GitHub Release](https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation/releases/tag/v1.0.0) at commit 721959b3a2b001b2ce89f3ddad4346e2fe5d37da
+- [Zenodo open software record](https://zenodo.org/records/25315798)
+- Version DOI for citation: [10.5281/zenodo.25315798](https://doi.org/10.5281/zenodo.25315798)
+- Concept DOI for all versions: [10.5281/zenodo.25315797](https://doi.org/10.5281/zenodo.25315797)
 
 ## Audit and licensing
 
@@ -21,24 +21,9 @@ the original larking95 copyright and MIT notice. The numerical reference data an
 eight manuscript PDFs are CC BY 4.0. MATLAB and the optional toolbox binaries are
 obtained separately. Standard MATLAB legend is used for the reproduced plots.
 
-Git publication will use a fresh snapshot history to keep local Git identities
+Git publication uses a fresh snapshot history to keep local Git identities
 out of public history. Technical provenance and verified commit identifiers are
 retained in PROVENANCE.md. The candidate history remains local.
-
-## Release sequence
-
-The HayatoDan authentication was restored. The owner lookup found no existing repository. The public repository was created, its topics and description were verified, and the audited main branch was pushed. The next step is to sync and enable it in
-[Zenodo GitHub settings](https://zenodo.org/account/settings/github/). Confirm the
-integration before adding the actual publication date, tagging v1.0.0 and publishing
-the GitHub Release **v1.0.0 — Initial release**. Verify the resulting archive,
-commit and DOI from the public record.
-
-The [OJ-CSYS guidelines](https://ojcsys.github.io/pages/authorguidelines.html)
-call for a SUMMARY, reproduction README, license and dependency information.
-The repository URL and version DOI will go in the submission text file.
-
-Proposed Section V sentence after registration: “The MATLAB code and reference data
-for these simulations are available in the archived software release [software reference].”
 
 ## Pre-publication checks
 
@@ -54,7 +39,7 @@ redistribution notice were identified. The historical Phase 3 binary-data and
 standalone-execution audit was retained. This is a scoped inspection rather than
 a claim about every possible credential representation or third-party right.
 
-Publication will use a single-root main branch with an audited release tree.
+Publication uses a single-root main branch with an audited release tree.
 The local pre-publication commits and author identities are outside this branch.
 
 The Git-only ZIP of snapshot 085d12c6179d129cb029effe078f578c3e10bb87 was
@@ -62,3 +47,34 @@ extracted into a separate directory. On R2024b Update 7 / win64, with the
 personal userpath removed, validate_release_candidate passed and Mode 1
 regenerated eight PDFs in 5.93 s. Modes 2 and 3 retain their Phase 3 evidence.
 No source, MAT or PDF blob differs from the verified Phase 3 tree.
+
+## Publication and archive verification
+
+GitHub reported a public v1.0.0 release at 05:16:11 UTC. The Zenodo GitHub
+webhook was enabled before publication. Zenodo issued an open Software record
+with one creator, Hayato Dan, and version 1.0.0. Its related identifier points
+to the exact GitHub tag. The record uses MIT for the software and documents
+CC BY 4.0 for the reference data and figure PDFs.
+
+The version DOI and concept DOI both resolved over HTTPS. The downloaded ZIP
+matched Zenodo’s advertised MD5. All 227 archived file names and SHA-256
+values matched the Git v1.0.0 tree, including the eight manuscript figure PDFs.
+The release date was recorded in CITATION.cff before tagging. README, DOI
+metadata and submission files were added on main after release.
+
+## Manuscript submission material
+
+The [OJ-CSYS author guidelines](https://ojcsys.github.io/pages/authorguidelines.html)
+call for reproduction instructions, a SUMMARY and license information, and give
+a DOI citation and repository-link text file as a submission route.
+Use the [BibTeX entry](submission/software.bib) and the
+[PaperPlaza repository file](submission/code_repository.txt).
+
+Proposed Section V sentence:
+
+> The MATLAB code and reference data for the numerical simulations are available
+> in the archived software release \cite{dan2026sqpnmpc}.
+
+Phase 3 remains the evidence for full simulation and redesign. Minimal MATLAB
+Toolbox configurations and other environments remain unverified. The research
+and manuscript repositories were left unchanged.
