@@ -1,0 +1,1309 @@
+{
+  "testedCommit": "13b0fb03bc1b75ab3980259e2c113b18266456ec",
+  "mode1": {
+    "executionSeconds": 7.4914396,
+    "scientificFiguresPassed": 8,
+    "visualFiguresReviewed": 8,
+    "originalNumericLeavesPreserved": 6083,
+    "decorativeLayoutCompared": false,
+    "withoutUserpathSeconds": 5.5606041
+  },
+  "fixed": {
+    "mode": "FIXED",
+    "caseResults": [
+      {
+        "radius": 1.051487486342729,
+        "referenceRadius": 1.051487486342729,
+        "alpha": 1,
+        "referenceAlpha": 1,
+        "alphaBitEqual": true,
+        "alphaDC": 1,
+        "referenceAlphaDC": 1,
+        "coefficientsBitEqual": true,
+        "coefficientsMatch": true,
+        "oscillatoryFrequencyHz": 2.417998730556485,
+        "oscillatorySigma": 2.0082326128827996,
+        "phaseExtremumDeg": 0,
+        "family": "PROPORTIONAL",
+        "initialThetaRad": 0.03490658503988659,
+        "initialOmegaRadPerSecond": 0,
+        "initialTorqueNm": -1.4441960665485367,
+        "minPhysicalMargins": [
+          -0.19383012904649613,
+          -2.9461771551440235,
+          -1.0980793513695488
+        ],
+        "referenceMinPhysicalMargins": [
+          -0.19383012904649613,
+          -2.9461771551440235,
+          -1.0980793513695488
+        ],
+        "eventCount": 172,
+        "referenceEventCount": 172,
+        "eventTypes": [
+          "ADMM_PROJECTION_BRANCH",
+          "PHYSICAL_CONTACT",
+          "PHYSICAL_EXCEEDANCE",
+          "REFERENCE_VALIDITY_LOSS"
+        ],
+        "decaySlope": -0.032213458818893786,
+        "referenceDecaySlope": -0.032213458818893786,
+        "distanceInitial": 5.408763573664074,
+        "distanceFinal": 83.04251506462589,
+        "referenceDistanceFinal": 83.04251506462589
+      },
+      {
+        "radius": 0.9748355146870473,
+        "referenceRadius": 0.9748355146870473,
+        "alpha": 1.247505004140014,
+        "referenceAlpha": 1.247505004140014,
+        "alphaBitEqual": true,
+        "alphaDC": 1.247505004140014,
+        "referenceAlphaDC": 1.247505004140014,
+        "coefficientsBitEqual": true,
+        "coefficientsMatch": true,
+        "oscillatoryFrequencyHz": 3.0620551981381663,
+        "oscillatorySigma": -1.0194610040520773,
+        "phaseExtremumDeg": 0,
+        "family": "PROPORTIONAL",
+        "initialThetaRad": 0.03490658503988659,
+        "initialOmegaRadPerSecond": 0,
+        "initialTorqueNm": -1.4441960665485367,
+        "minPhysicalMargins": [
+          0.1318549967226526,
+          0.11964832913870216,
+          2.120695284822662
+        ],
+        "referenceMinPhysicalMargins": [
+          0.1318549967226526,
+          0.11964832913870216,
+          2.120695284822662
+        ],
+        "eventCount": 0,
+        "referenceEventCount": 0,
+        "eventTypes": [],
+        "decaySlope": -1.0243115270797334,
+        "referenceDecaySlope": -1.0243115270797334,
+        "distanceInitial": 5.408763573664074,
+        "distanceFinal": 0.06105446567139956,
+        "referenceDistanceFinal": 0.06105446567139956
+      },
+      {
+        "radius": 0.9497986257988361,
+        "referenceRadius": 0.9497986257988361,
+        "alpha": [
+          22.096782638792376,
+          1,
+          -28.845296148957562,
+          2.7384196342643623
+        ],
+        "referenceAlpha": [
+          22.096782638792376,
+          1,
+          -28.845296148957562,
+          2.7384196342643623
+        ],
+        "alphaBitEqual": true,
+        "alphaDC": 1.4330125702369632,
+        "referenceAlphaDC": 1.4330125702369632,
+        "coefficientsBitEqual": true,
+        "coefficientsMatch": true,
+        "oscillatoryFrequencyHz": 2.1664131965179982,
+        "oscillatorySigma": -2.0602115880119767,
+        "phaseExtremumDeg": 18.236484727633233,
+        "family": "PHASE_LEAD",
+        "initialThetaRad": 0.03490658503988659,
+        "initialOmegaRadPerSecond": 0,
+        "initialTorqueNm": -1.4441960665485367,
+        "minPhysicalMargins": [
+          0.13962634015954636,
+          0.33535302825951185,
+          2.413053640033824
+        ],
+        "referenceMinPhysicalMargins": [
+          0.13962634015954636,
+          0.33535302825951185,
+          2.413053640033824
+        ],
+        "eventCount": 0,
+        "referenceEventCount": 0,
+        "eventTypes": [],
+        "decaySlope": -2.1058468862674244,
+        "referenceDecaySlope": -2.1058468862674244,
+        "distanceInitial": 5.408763573664074,
+        "distanceFinal": 0.00023257911074179527,
+        "referenceDistanceFinal": 0.00023257911074179527
+      }
+    ],
+    "checks": [
+      {
+        "name": "NONE/complete",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/spectrum status",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/simulation settings and coefficients",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/bit-exact realization",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/radius",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/lifted matrix",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/modal frequencyHz",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/modal sigma",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/compensator family",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/frequency pole",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/frequency zero",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/frequency dcGain",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/frequency highFrequencyGain",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/frequency omegaExtremum",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/frequency phaseExtremumDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/frequency targetOmega",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/frequency targetGainDB",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/frequency targetPhaseDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/frequency omega",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/frequency gainDB",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/frequency phaseDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/update times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/observation times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial x",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial p",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial w",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial held",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial chi",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/initial torque",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/sample clock",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/one-period release clock",
+        "pass": true,
+        "maxAbsError": 8.881784197001252E-16
+      },
+      {
+        "name": "NONE/delayed readout/warm inheritance",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/p update from old direction",
+        "pass": true,
+        "maxAbsError": 1.0658141036401503E-14
+      },
+      {
+        "name": "NONE/observed violations of each limit",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/fine theta rad",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/sampled theta rad",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/fine omega rad/s",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/sampled omega rad/s",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/fine torque N m",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/sampled torque N m",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/min physical margins",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/event identities and counts",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/event times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/equilibrium distance",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/fitted log decay",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/published rounded radius",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/complete",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/spectrum status",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/simulation settings and coefficients",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/bit-exact realization",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/radius",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/lifted matrix",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/modal frequencyHz",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/modal sigma",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/compensator family",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/frequency pole",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/frequency zero",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/frequency dcGain",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/frequency highFrequencyGain",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/frequency omegaExtremum",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/frequency phaseExtremumDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/frequency targetOmega",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/frequency targetGainDB",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/frequency targetPhaseDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/frequency omega",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/frequency gainDB",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/frequency phaseDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/update times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/observation times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial x",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial p",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial w",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial held",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial chi",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/initial torque",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/sample clock",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/one-period release clock",
+        "pass": true,
+        "maxAbsError": 8.881784197001252E-16
+      },
+      {
+        "name": "OPT_STATIC/delayed readout/warm inheritance",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/p update from old direction",
+        "pass": true,
+        "maxAbsError": 4.440892098500626E-16
+      },
+      {
+        "name": "OPT_STATIC/inside all observed limits",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/fine theta rad",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/sampled theta rad",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/fine omega rad/s",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/sampled omega rad/s",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/fine torque N m",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/sampled torque N m",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/min physical margins",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/event identities and counts",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/event times",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/equilibrium distance",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/fitted log decay",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/published rounded radius",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/complete",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/spectrum status",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/simulation settings and coefficients",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/bit-exact realization",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/radius",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/lifted matrix",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/modal frequencyHz",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/modal sigma",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/compensator family",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/frequency pole",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency zero",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency dcGain",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency highFrequencyGain",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency omegaExtremum",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency phaseExtremumDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency targetOmega",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency targetGainDB",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency targetPhaseDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency omega",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency gainDB",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/frequency phaseDeg",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/update times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/observation times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial x",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial p",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial w",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial held",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial chi",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial torque",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/sample clock",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/one-period release clock",
+        "pass": true,
+        "maxAbsError": 8.881784197001252E-16
+      },
+      {
+        "name": "OPT/delayed readout/warm inheritance",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/p update from old direction",
+        "pass": true,
+        "maxAbsError": 1.7541523789077473E-14
+      },
+      {
+        "name": "OPT/chi update from old direction",
+        "pass": true,
+        "maxAbsError": 1.3461454173580023E-14
+      },
+      {
+        "name": "OPT/inside all observed limits",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/fine theta rad",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/sampled theta rad",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/fine omega rad/s",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/sampled omega rad/s",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/fine torque N m",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/sampled torque N m",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/min physical margins",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/event identities and counts",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/event times",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/equilibrium distance",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/fitted log decay",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/published rounded radius",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "Published spectral order",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "Published decay ordering",
+        "pass": true,
+        "maxAbsError": []
+      }
+    ],
+    "passed": true,
+    "coefficientsMatch": true,
+    "coefficientsBitEqual": true,
+    "elapsedSeconds": 13.984299,
+    "matlabVersion": "24.2.0.3070828 (R2024b) Update 7",
+    "architecture": "win64",
+    "runID": "experiment_20261217_135206_58a40d98"
+  },
+  "redesign": {
+    "mode": "REDESIGN",
+    "caseResults": [
+      {
+        "radius": 1.051487486342729,
+        "referenceRadius": 1.051487486342729,
+        "alpha": 1,
+        "referenceAlpha": 1,
+        "alphaBitEqual": true,
+        "alphaDC": 1,
+        "referenceAlphaDC": 1,
+        "coefficientsBitEqual": true,
+        "coefficientsMatch": true,
+        "searchEvaluations": 0,
+        "referenceSearchEvaluations": 0,
+        "oscillatoryFrequencyHz": 2.417998730556485,
+        "oscillatorySigma": 2.0082326128827996,
+        "phaseExtremumDeg": 0,
+        "family": "PROPORTIONAL",
+        "initialThetaRad": 0.03490658503988659,
+        "initialOmegaRadPerSecond": 0,
+        "initialTorqueNm": -1.4441960665485367,
+        "minPhysicalMargins": [
+          -0.19383012904649613,
+          -2.9461771551440235,
+          -1.0980793513695488
+        ],
+        "referenceMinPhysicalMargins": [
+          -0.19383012904649613,
+          -2.9461771551440235,
+          -1.0980793513695488
+        ],
+        "eventCount": 172,
+        "referenceEventCount": 172,
+        "eventTypes": [
+          "ADMM_PROJECTION_BRANCH",
+          "PHYSICAL_CONTACT",
+          "PHYSICAL_EXCEEDANCE",
+          "REFERENCE_VALIDITY_LOSS"
+        ],
+        "decaySlope": -0.032213458818893786,
+        "referenceDecaySlope": -0.032213458818893786,
+        "distanceInitial": 5.408763573664074,
+        "distanceFinal": 83.04251506462589,
+        "referenceDistanceFinal": 83.04251506462589
+      },
+      {
+        "radius": 0.9748355146870473,
+        "referenceRadius": 0.9748355146870473,
+        "alpha": 1.247505004140014,
+        "referenceAlpha": 1.247505004140014,
+        "alphaBitEqual": true,
+        "alphaDC": 1.247505004140014,
+        "referenceAlphaDC": 1.247505004140014,
+        "coefficientsBitEqual": true,
+        "coefficientsMatch": true,
+        "searchEvaluations": 230,
+        "referenceSearchEvaluations": 230,
+        "oscillatoryFrequencyHz": 3.0620551981381663,
+        "oscillatorySigma": -1.0194610040520773,
+        "phaseExtremumDeg": 0,
+        "family": "PROPORTIONAL",
+        "initialThetaRad": 0.03490658503988659,
+        "initialOmegaRadPerSecond": 0,
+        "initialTorqueNm": -1.4441960665485367,
+        "minPhysicalMargins": [
+          0.1318549967226526,
+          0.11964832913870216,
+          2.120695284822662
+        ],
+        "referenceMinPhysicalMargins": [
+          0.1318549967226526,
+          0.11964832913870216,
+          2.120695284822662
+        ],
+        "eventCount": 0,
+        "referenceEventCount": 0,
+        "eventTypes": [],
+        "decaySlope": -1.0243115270797334,
+        "referenceDecaySlope": -1.0243115270797334,
+        "distanceInitial": 5.408763573664074,
+        "distanceFinal": 0.06105446567139956,
+        "referenceDistanceFinal": 0.06105446567139956
+      },
+      {
+        "radius": 0.9497986257988361,
+        "referenceRadius": 0.9497986257988361,
+        "alpha": [
+          22.096782638792376,
+          1,
+          -28.845296148957562,
+          2.7384196342643623
+        ],
+        "referenceAlpha": [
+          22.096782638792376,
+          1,
+          -28.845296148957562,
+          2.7384196342643623
+        ],
+        "alphaBitEqual": true,
+        "alphaDC": 1.4330125702369632,
+        "referenceAlphaDC": 1.4330125702369632,
+        "coefficientsBitEqual": true,
+        "coefficientsMatch": true,
+        "searchEvaluations": 3566,
+        "referenceSearchEvaluations": 3566,
+        "oscillatoryFrequencyHz": 2.1664131965179982,
+        "oscillatorySigma": -2.0602115880119767,
+        "phaseExtremumDeg": 18.236484727633233,
+        "family": "PHASE_LEAD",
+        "initialThetaRad": 0.03490658503988659,
+        "initialOmegaRadPerSecond": 0,
+        "initialTorqueNm": -1.4441960665485367,
+        "minPhysicalMargins": [
+          0.13962634015954636,
+          0.33535302825951185,
+          2.413053640033824
+        ],
+        "referenceMinPhysicalMargins": [
+          0.13962634015954636,
+          0.33535302825951185,
+          2.413053640033824
+        ],
+        "eventCount": 0,
+        "referenceEventCount": 0,
+        "eventTypes": [],
+        "decaySlope": -2.1058468862674244,
+        "referenceDecaySlope": -2.1058468862674244,
+        "distanceInitial": 5.408763573664074,
+        "distanceFinal": 0.00023257911074179527,
+        "referenceDistanceFinal": 0.00023257911074179527
+      }
+    ],
+    "checks": [
+      {
+        "name": "NONE/complete",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/spectrum status",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/simulation settings",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/redesign radius",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/update times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/observation times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial x",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial p",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial w",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial held",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/initial chi",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/initial torque",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/sample clock",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "NONE/one-period release clock",
+        "pass": true,
+        "maxAbsError": 8.881784197001252E-16
+      },
+      {
+        "name": "NONE/delayed readout/warm inheritance",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "NONE/p update from old direction",
+        "pass": true,
+        "maxAbsError": 1.0658141036401503E-14
+      },
+      {
+        "name": "NONE/observed violations of each limit",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/complete",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/spectrum status",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/simulation settings",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/redesign radius",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/design budget",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/update times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/observation times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial x",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial p",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial w",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial held",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/initial chi",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/initial torque",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/sample clock",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT_STATIC/one-period release clock",
+        "pass": true,
+        "maxAbsError": 8.881784197001252E-16
+      },
+      {
+        "name": "OPT_STATIC/delayed readout/warm inheritance",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT_STATIC/p update from old direction",
+        "pass": true,
+        "maxAbsError": 4.440892098500626E-16
+      },
+      {
+        "name": "OPT_STATIC/inside all observed limits",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/complete",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/spectrum status",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/simulation settings",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/redesign radius",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/design budget",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/update times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/observation times",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial x",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial p",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial w",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial held",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial chi",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/initial torque",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/sample clock",
+        "pass": true,
+        "maxAbsError": 0
+      },
+      {
+        "name": "OPT/one-period release clock",
+        "pass": true,
+        "maxAbsError": 8.881784197001252E-16
+      },
+      {
+        "name": "OPT/delayed readout/warm inheritance",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "OPT/p update from old direction",
+        "pass": true,
+        "maxAbsError": 1.7541523789077473E-14
+      },
+      {
+        "name": "OPT/chi update from old direction",
+        "pass": true,
+        "maxAbsError": 1.3461454173580023E-14
+      },
+      {
+        "name": "OPT/inside all observed limits",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "Published spectral order",
+        "pass": true,
+        "maxAbsError": []
+      },
+      {
+        "name": "Published decay ordering",
+        "pass": true,
+        "maxAbsError": []
+      }
+    ],
+    "passed": true,
+    "coefficientsMatch": true,
+    "coefficientsBitEqual": true,
+    "elapsedSeconds": 80.3089681,
+    "matlabVersion": "24.2.0.3070828 (R2024b) Update 7",
+    "architecture": "win64",
+    "runID": "experiment_20261217_135247_79532245"
+  },
+  "resources": [
+    {
+      "mode": "FIXED",
+      "exitCode": 0,
+      "stopReason": "",
+      "elapsedSeconds": 28.3214042,
+      "sampledPeakPrivateBytes": 1923813376,
+      "sampledPeakGeneratedBytes": 33949057,
+      "wallLimitSeconds": 180,
+      "privateLimitBytes": 4294967296,
+      "generatedLimitBytes": 268435456
+    },
+    {
+      "mode": "REDESIGN",
+      "exitCode": 0,
+      "stopReason": "",
+      "elapsedSeconds": 90.3636945,
+      "sampledPeakPrivateBytes": 2075074560,
+      "sampledPeakGeneratedBytes": 36192467,
+      "wallLimitSeconds": 180,
+      "privateLimitBytes": 4294967296,
+      "generatedLimitBytes": 268435456
+    }
+  ],
+  "dependencyAnalysis": {
+    "mode1SourceFiles": 10,
+    "mode2SourceFiles": 140,
+    "mode3SourceFiles": 140,
+    "nonCloneSourceFiles": 0,
+    "mode1Products": [
+      "MATLAB"
+    ]
+  }
+}

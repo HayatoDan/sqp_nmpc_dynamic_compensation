@@ -1,0 +1,20 @@
+{
+  "title": "SQP NMPC Dynamic Compensation",
+  "creators": [
+    {
+      "name": "Dan, Hayato"
+    }
+  ],
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "mit",
+  "description": "<p>MATLAB implementation and reproduction package for the manuscript <em>Dynamic Compensation of SQP for Nonlinear MPC With a Finite-Iteration QP Solver</em>. Includes figure regeneration, fixed-compensator simulation and compensator redesign.</p><p>The author-owned software is MIT-licensed. Reference numerical data and eight figure PDFs are licensed under CC BY 4.0. Third-party notices are in external/LICENSES.</p>",
+  "keywords": [
+    "nonlinear model predictive control",
+    "sequential quadratic programming",
+    "dynamic compensation",
+    "real-time optimization",
+    "quadratic programming"
+  ]
+}

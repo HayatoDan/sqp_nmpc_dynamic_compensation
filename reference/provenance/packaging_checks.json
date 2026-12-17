@@ -1,0 +1,7 @@
+{
+  "computationalModulesByteIdentical": true,
+  "sourceDataHashesUnchanged": true,
+  "packagedDataHashesValid": true,
+  "rawBytePrivacyScanHits": [],
+  "scanScope": "All candidate files except .git, generated outputs and cache; UTF-8 and UTF-16LE. MATLAB decoded MAT audit is separate."
+}

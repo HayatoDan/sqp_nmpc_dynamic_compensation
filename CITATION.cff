@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "SQP NMPC Dynamic Compensation"
+type: software
+authors:
+  - given-names: Hayato
+    family-names: Dan
+version: "1.0.0"
+repository-code: "https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation"
+license: MIT
+abstract: "MATLAB reproduction package for Dynamic Compensation of SQP for Nonlinear MPC With a Finite-Iteration QP Solver."

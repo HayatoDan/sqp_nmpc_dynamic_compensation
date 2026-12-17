@@ -1,0 +1,48 @@
+{
+  "source": "paper_run/fig_for_paper_large",
+  "paperCommit": "a0f7005ec3f374a84d2dfff5a6a60d4eee1e0681",
+  "layout": "paper_figure_layout.mat",
+  "layoutSHA256": "3c96c16744610e1454b2d79e958fd8d1f3c85a9a67dee8751a95e071b78d250a",
+  "files": [
+    {
+      "name": "NONE_P01_decay.pdf",
+      "pdfSHA256": "49d144c3af179d44e437d5edea56d75bf6054ca63ac5083bfd19e13f46311da5",
+      "originalFigSHA256": "ecb384024d32f9ab9470eb3a995aa12c8b780c6f93f0f0ea68453cee6f24029f"
+    },
+    {
+      "name": "NONE_P01_omega.pdf",
+      "pdfSHA256": "a315576369f8114a89e5013560b3e97889fc1f1e9553d0f4a8f147823ca8a27f",
+      "originalFigSHA256": "a22cce88ac137bbb9de206736d2c4fdf39c3fcbd847b20c909e14987c7c3cd27"
+    },
+    {
+      "name": "NONE_P01_theta.pdf",
+      "pdfSHA256": "b53a4466a7db8838e44ddf4015fe322c54615c0d3d4c3607cc8ae8e7dc97d5d8",
+      "originalFigSHA256": "4fdf61b004fcdfc93014b311d95b9d6978698dd0a770b55bfb8bb7184785e12f"
+    },
+    {
+      "name": "NONE_P01_torque.pdf",
+      "pdfSHA256": "d46d3aa67b634584099d4a2e657f00a531afc5ccc69747d1aa9248e4e799a0d8",
+      "originalFigSHA256": "05249ece7948dfcfbbec5795d3e54d2932668e9c369c01d2d3301727b01c82f6"
+    },
+    {
+      "name": "OPTs_P01_decay.pdf",
+      "pdfSHA256": "d7b5aa2b355bbe8b62bbaa4fa6de0371ff7caeceda22a715956b67f07405967a",
+      "originalFigSHA256": "3b3e2b3121438e6a2afb7b1e92088f6a3e4708c84f5e805acb7034d9bdf9c398"
+    },
+    {
+      "name": "OPTs_P01_omega.pdf",
+      "pdfSHA256": "cb223dd5c471fdb496602cf4a05118c64e263c82a7004f7aeadb0dabf8000209",
+      "originalFigSHA256": "8b7a6360573a4fff3e4d98777558aee0a3bf65885bd22a9d32d396068255e75a"
+    },
+    {
+      "name": "OPTs_P01_theta.pdf",
+      "pdfSHA256": "280c59b1d2c62cde70acd0e64f871dc0e94e56676fa8c48d5522d53702c84556",
+      "originalFigSHA256": "2d297fbafe741a13c3c092071cff8064f25ea2f98bf6030cc68427ad4ac83cc1"
+    },
+    {
+      "name": "OPTs_P01_torque.pdf",
+      "pdfSHA256": "ea778cc6ff566b9e0e19a8f34115b1b2cb3c276c1e33655a734ba44d32fde12c",
+      "originalFigSHA256": "f4d8252911b3b0d67aea2c9b9ec11546ab24a64dff541530f8cd85ee62c6c12d"
+    }
+  ]
+}
