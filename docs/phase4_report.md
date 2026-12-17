@@ -58,3 +58,9 @@ a claim about every possible credential representation or third-party right.
 
 Publication will use a single-root main branch with an audited release tree.
 The local pre-publication commits and author identities are outside this branch.
+
+The Git-only ZIP of snapshot 085d12c6179d129cb029effe078f578c3e10bb87 was
+extracted into a separate directory. On R2024b Update 7 / win64, with the
+personal userpath removed, validate_release_candidate passed and Mode 1
+regenerated eight PDFs in 5.93 s. Modes 2 and 3 retain their Phase 3 evidence.
+No source, MAT or PDF blob differs from the verified Phase 3 tree.
