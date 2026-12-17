@@ -4,7 +4,7 @@ The package is prepared for the first release of **SQP NMPC Dynamic Compensation
 Version 1.0.0 is intended for the public repository below. The manuscript remains
 unpublished and its files are outside the scope of this release.
 
-- Repository target: https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation
+- Public repository: https://github.com/HayatoDan/sqp_nmpc_dynamic_compensation
 - GitHub Release, Zenodo record, version DOI and concept DOI: awaiting publication.
 - Release date in CITATION.cff: to be added on the actual release date.
 - PaperPlaza file and IEEE BibTeX: to be finalized from the verified version DOI.
@@ -27,9 +27,7 @@ retained in PROVENANCE.md. The candidate history remains local.
 
 ## Release sequence
 
-GitHub CLI reported an invalid HayatoDan login. An authenticated repository lookup
-returned 404. Recheck the name with the restored owner login before creating the
-public repository. Once the audited main branch is published, sync and enable it in
+The HayatoDan authentication was restored. The owner lookup found no existing repository. The public repository was created, its topics and description were verified, and the audited main branch was pushed. The next step is to sync and enable it in
 [Zenodo GitHub settings](https://zenodo.org/account/settings/github/). Confirm the
 integration before adding the actual publication date, tagging v1.0.0 and publishing
 the GitHub Release **v1.0.0 — Initial release**. Verify the resulting archive,
